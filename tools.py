@@ -18,7 +18,7 @@ def animate(path):
     canvas.pack()
     
     # Load the knight image using Pillow
-    knight_image = Image.open("D:\\USTHB\\M1\\S1\\RP\\Projet2\\images\\knight.png")
+    knight_image = Image.open("D:\\USTHB\\M1\\S1\\RP\\knight-tour\\images\\knight.png")
     knight_image = knight_image.convert("RGBA")
     
     # Make white pixels transparent
